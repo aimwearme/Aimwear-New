@@ -1,0 +1,92 @@
+/**
+ * AIMWEAR Design Tokens
+ * Complete redesign for white-background editorial ecosystem.
+ */
+
+:root {
+  /* -------------------------------------------------------------------------
+   * Color System (White Background Theme)
+   * ------------------------------------------------------------------------- */
+  --color-bg: #FFFFFF;
+  --color-ink: #000000;
+  --color-muted: #6B6B6B;
+  --color-dark-section: #000000;
+  --color-hero-overlay: rgba(0, 0, 0, 0.25);
+  --color-button-light-bg: #FFFFFF;
+  --color-button-light-text: #000000;
+  --color-button-dark-bg: #000000;
+  --color-button-dark-text: #FFFFFF;
+
+  /* -------------------------------------------------------------------------
+   * Typography Scale (Fluid with clamp)
+   * ------------------------------------------------------------------------- */
+  --text-h1: clamp(2.75rem, 5vw, 3.75rem);
+  --text-h2: clamp(2.25rem, 4vw, 3rem);
+  --text-nav: clamp(1.75rem, 3vw, 2rem);
+  --text-body: clamp(0.75rem, 1vw, 0.8125rem);
+  --text-eyebrow: clamp(0.5625rem, 0.8vw, 0.625rem);
+  --text-caption: clamp(0.5625rem, 0.8vw, 0.625rem);
+  --text-news-headline: clamp(1rem, 1.5vw, 1.125rem);
+  --text-footer-nav: clamp(1.125rem, 1.5vw, 1.25rem);
+
+  /* -------------------------------------------------------------------------
+   * Font Families (Monument Condensed headings, Manrope everywhere else)
+   * ------------------------------------------------------------------------- */
+  --font-family-primary: var(--font-primary, "Manrope", sans-serif);
+  --font-family-display: var(--font-display, "Monument Extended", sans-serif);
+
+  /* -------------------------------------------------------------------------
+   * Spacing & Grid System
+   * ------------------------------------------------------------------------- */
+  --page-padding: clamp(12px, 1.5vw, 32px);
+  --grid-columns: 12;
+  --grid-gutter: 1.5vw;
+  --section-gap: clamp(8rem, 15vh, 12rem);
+  --header-height: 64px;
+
+  /* -------------------------------------------------------------------------
+   * Animation & Transition Timing
+   * ------------------------------------------------------------------------- */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --duration-fast: 300ms;
+  --duration-normal: 600ms;
+  --duration-slow: 1000ms;
+  --duration-reveal: 800ms;
+
+  /* -------------------------------------------------------------------------
+   * Z-Index Layer Stack
+   * ------------------------------------------------------------------------- */
+  --z-base: 1;
+  --z-overlay: 10;
+  --z-menu: 90;
+  --z-header: 95;
+  --z-cursor: 99;
+  --z-preloader: 100;
+
+  /* -------------------------------------------------------------------------
+   * Border Radius (Square corners everywhere)
+   * ------------------------------------------------------------------------- */
+  --border-radius: 0;
+
+  /* -------------------------------------------------------------------------
+   * Compatibility Tokens (Preserve layout / skeleton stability)
+   * ------------------------------------------------------------------------- */
+  --color-bg-primary: var(--color-bg);
+  --color-bg-secondary: var(--color-bg);
+  --color-bg-surface: var(--color-bg);
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: var(--color-muted);
+  --color-text-muted: var(--color-muted);
+  --color-text-inverse: var(--color-bg);
+  --color-border: #E5E5E5;
+  --color-border-subtle: #F0F0F0;
+  --container-gutter: var(--page-padding);
+  --container-max-width: 1760px;
+}
+
+*,
+*::before,
+*::after {
+  border-radius: 0;
+}

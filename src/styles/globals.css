@@ -1,0 +1,104 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme {
+  --color-bg: var(--color-bg);
+  --color-ink: var(--color-ink);
+  --color-muted: var(--color-muted);
+  --color-dark-section: var(--color-dark-section);
+  --color-hero-overlay: var(--color-hero-overlay);
+  --color-button-light-bg: var(--color-button-light-bg);
+  --color-button-light-text: var(--color-button-light-text);
+  --color-button-dark-bg: var(--color-button-dark-bg);
+  --color-button-dark-text: var(--color-button-dark-text);
+
+  --font-sans: var(--font-family-primary);
+  --font-primary: var(--font-family-primary);
+  --font-display: var(--font-family-display);
+
+  --text-h1: var(--text-h1);
+  --text-h2: var(--text-h2);
+  --text-nav: var(--text-nav);
+  --text-body: var(--text-body);
+  --text-eyebrow: var(--text-eyebrow);
+  --text-caption: var(--text-caption);
+  --text-news-headline: var(--text-news-headline);
+  --text-footer-nav: var(--text-footer-nav);
+
+  --ease-cinematic: var(--ease-cinematic);
+  --ease-out-expo: var(--ease-out-expo);
+}
+
+/* -------------------------------------------------------------------------
+ * Lenis Smooth Scroll Recommended Styles
+ * ------------------------------------------------------------------------- */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-smooth iframe {
+  pointer-events: none;
+}
+
+/* -------------------------------------------------------------------------
+ * Base Document Styles
+ * ------------------------------------------------------------------------- */
+html {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-family-primary);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-family-primary);
+}
+
+/* -------------------------------------------------------------------------
+ * Accessibility & Reduced Motion Safeguards
+ * ------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* -------------------------------------------------------------------------
+ * Typography Utilities
+ * ------------------------------------------------------------------------- */
+.uppercase-label {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: var(--text-eyebrow);
+}
+
+/* Hide Next.js dev indicator badge */
+nextjs-portal,
+[data-nextjs-toast],
+#__next-build-watcher {
+  display: none !important;
+}
