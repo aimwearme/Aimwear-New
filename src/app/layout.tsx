@@ -8,6 +8,14 @@ import { Footer } from "@/components/layout/Footer";
 import { PageTransitionWrapper } from "@/components/layout/PageTransitionWrapper";
 import { Preloader } from "@/components/ui/Preloader";
 import { SITE_CONFIG } from "@/lib/constants";
+import { JsonLd } from "@/components/seo/JsonLd";
+import {
+  buildLocalBusinessJsonLd,
+  buildOrganizationJsonLd,
+  buildWebSiteJsonLd,
+} from "@/lib/seo/jsonld";
+import { GoogleAnalytics } from "@/components/analytics/GoogleAnalytics";
+import { DOMAIN_URL } from "@/lib/seo/metadata";
 
 // Self-hosted fonts matching DESIGN-SPEC
 const monumentExtended = localFont({
@@ -43,13 +51,19 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_CONFIG.url),
+  metadataBase: new URL(DOMAIN_URL),
   title: {
-    default: `${SITE_CONFIG.name} — ${SITE_CONFIG.tagline}`,
+    default: `${SITE_CONFIG.name} — Hip Hop Merch, Streetwear & Artist Apparel`,
     template: `%s | ${SITE_CONFIG.name}`,
   },
   description: SITE_CONFIG.description,
   applicationName: SITE_CONFIG.name,
+  verification: {
+    google: process.env.NEXT_PUBLIC_GSC_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_VERIFICATION }
+      : undefined,
+  },
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -65,11 +79,19 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
-      lang="en"
+      lang="en-IN"
       className={`${manrope.variable} ${monumentExtended.variable}`}
       suppressHydrationWarning
     >
       <body className="flex min-h-screen flex-col bg-[var(--color-bg)] text-[var(--color-ink)] antialiased font-sans">
+        <JsonLd
+          data={[
+            buildOrganizationJsonLd(),
+            buildWebSiteJsonLd(),
+            buildLocalBusinessJsonLd(),
+          ]}
+        />
+        <GoogleAnalytics />
         <Providers>
           <Preloader />
           <Header />

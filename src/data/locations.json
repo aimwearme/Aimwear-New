@@ -1,0 +1,782 @@
+{
+  "states": [
+    {
+      "name": "Kerala",
+      "slug": "kerala",
+      "batch": 1,
+      "regionNote": "AIMWEAR's home state—where Malayalam hip hop, underground rap cyphers, indie bands, classical percussion, and AURA 2027 in Kochi unite.",
+      "districts": [
+        {
+          "name": "Thiruvananthapuram",
+          "slug": "thiruvananthapuram",
+          "batch": 1,
+          "regionNote": "Kerala's southern capital blends college cyphers, coastal skate spots, and classical-meets-electronic indie stages.",
+          "sceneFocus": "university campus collectives, Kovalam coastal sessions, and Technopark after-hours beatmakers",
+          "towns": [
+            {
+              "name": "Thiruvananthapuram",
+              "slug": "thiruvananthapuram",
+              "batch": 1,
+              "note": "Capital city hub with active indie gigs and underground rap sessions around Statue and Kowdiar."
+            },
+            {
+              "name": "Kovalam",
+              "slug": "kovalam",
+              "batch": 1,
+              "note": "Coastal surf and sunset acoustic-electronic culture drawing touring indie artists."
+            },
+            {
+              "name": "Varkala",
+              "slug": "varkala",
+              "batch": 1,
+              "note": "Cliffside creative community hosting independent live sets, vinyl nights, and streetwear pop-ups."
+            },
+            {
+              "name": "Kazhakkoottam",
+              "slug": "kazhakkoottam",
+              "batch": 1,
+              "note": "Tech and student corridor where young producers and lyricists gather after hours."
+            },
+            {
+              "name": "Neyyattinkara",
+              "slug": "neyyattinkara",
+              "batch": 1,
+              "note": "Southern gateway town with growing Malayalam rap listeners and street-dance crews."
+            }
+          ]
+        },
+        {
+          "name": "Kollam",
+          "slug": "kollam",
+          "batch": 1,
+          "regionNote": "Port-city heritage meets raw Malayalam street rap, college festivals, and Ashtamudi lakeside creative collectives.",
+          "sceneFocus": "port-side street dance battles, college arts fests, and independent Tamil-Malayalam crossover tracks",
+          "towns": [
+            {
+              "name": "Kollam",
+              "slug": "kollam",
+              "batch": 1,
+              "note": "Historic coastal hub with an energetic youth hip hop and b-boying community."
+            },
+            {
+              "name": "Karunagappally",
+              "slug": "karunagappally",
+              "batch": 1,
+              "note": "Fast-growing town along NH-66 with active independent music listeners and sneakerheads."
+            },
+            {
+              "name": "Paravur",
+              "slug": "paravur",
+              "batch": 1,
+              "note": "Backwater-to-sea stretch where local visual artists and MCs collaborate on DIY shoots."
+            }
+          ]
+        },
+        {
+          "name": "Pathanamthitta",
+          "slug": "pathanamthitta",
+          "batch": 1,
+          "regionNote": "Central Travancore hills with strong vocal traditions, studio producers, and diaspora-connected streetwear audiences.",
+          "sceneFocus": "home-studio vocalists, gospel-to-soul harmonies, and indie acoustic-rap hybrids",
+          "towns": [
+            {
+              "name": "Thiruvalla",
+              "slug": "thiruvalla",
+              "batch": 1,
+              "note": "Youth-driven town with recording studios, campus bands, and strong streetwear appetite."
+            },
+            {
+              "name": "Adoor",
+              "slug": "adoor",
+              "batch": 1,
+              "note": "Cultural crossroads known for cinema appreciation and emerging independent music creators."
+            }
+          ]
+        },
+        {
+          "name": "Alappuzha",
+          "slug": "alappuzha",
+          "batch": 1,
+          "regionNote": "Home ground of underground voices like MURY, where backwater towns feed gritty storytelling and authentic Kerala hip hop.",
+          "sceneFocus": "Alappuzha underground rap, grassroots cyphers, and DIY music video collectives",
+          "towns": [
+            {
+              "name": "Alappuzha",
+              "slug": "alappuzha",
+              "batch": 1,
+              "note": "Birthplace of MURY's underground rap rise and a cornerstone of Kerala's raw street sound."
+            },
+            {
+              "name": "Cherthala",
+              "slug": "cherthala",
+              "batch": 1,
+              "note": "Northern Alappuzha corridor linking coastal creators directly into the Kochi music circuit."
+            },
+            {
+              "name": "Kayamkulam",
+              "slug": "kayamkulam",
+              "batch": 1,
+              "note": "Vibrant central-Kerala town with active Malayalam rap fans and street-style communities."
+            }
+          ]
+        },
+        {
+          "name": "Kottayam",
+          "slug": "kottayam",
+          "batch": 1,
+          "regionNote": "Print and literary capital of Kerala where lyric-heavy songwriting, rock bands, and hip hop wordplay thrive side by side.",
+          "sceneFocus": "lyric-focused songwriting, campus rock-rap crossovers, and visual design studios",
+          "towns": [
+            {
+              "name": "Kottayam",
+              "slug": "kottayam",
+              "batch": 1,
+              "note": "Campus and publishing hub with deep appreciation for tight lyricism and graphic design."
+            },
+            {
+              "name": "Pala",
+              "slug": "pala",
+              "batch": 1,
+              "note": "Hill-edge town with strong student music clubs and independent apparel buyers."
+            },
+            {
+              "name": "Changanassery",
+              "slug": "changanassery",
+              "batch": 1,
+              "note": "Historic cultural town connecting central Travancore bands and solo vocalists."
+            }
+          ]
+        },
+        {
+          "name": "Idukki",
+          "slug": "idukki",
+          "batch": 1,
+          "regionNote": "High-range mist and mountain acoustics inspiring atmospheric electronic sets, folk fusion, and independent rap storytelling.",
+          "sceneFocus": "mountain folk-electronic fusion, acoustic-rap sessions, and visual location shoots",
+          "towns": [
+            {
+              "name": "Thodupuzha",
+              "slug": "thodupuzha",
+              "batch": 1,
+              "note": "Gateway to the high ranges with growing youth streetwear culture and studio collectives."
+            }
+          ]
+        },
+        {
+          "name": "Ernakulam",
+          "slug": "ernakulam",
+          "batch": 1,
+          "regionNote": "AIMWEAR's home district and the beating heart of Kerala's hip hop, indie, electronic, and AURA underground rap movement.",
+          "sceneFocus": "Kochi cyphers, Fort Kochi art spaces, Kakkanad studios, and AURA 2027 headquarters",
+          "towns": [
+            {
+              "name": "Kochi",
+              "slug": "kochi",
+              "batch": 1,
+              "note": "AIMWEAR HQ and Kerala's premier hip hop, streetwear, and live music capital."
+            },
+            {
+              "name": "Kanayannur",
+              "slug": "kanayannur",
+              "batch": 1,
+              "note": "Core Ernakulam taluk hub encompassing Kochi's central cultural corridors and live venues."
+            },
+            {
+              "name": "Kakkanad",
+              "slug": "kakkanad",
+              "batch": 1,
+              "note": "Creative tech and Infopark district packed with beatmakers, designers, and late-night studios."
+            },
+            {
+              "name": "Edappally",
+              "slug": "edappally",
+              "batch": 1,
+              "note": "High-energy urban junction linking street fashion, mall culture, and indie gigs."
+            },
+            {
+              "name": "Aluva",
+              "slug": "aluva",
+              "batch": 1,
+              "note": "Periyar riverside town with active youth cyphers and quick metro access to central Kochi."
+            },
+            {
+              "name": "Thrippunithura",
+              "slug": "thrippunithura",
+              "batch": 1,
+              "note": "Royal heritage town where classical percussion meets modern hip hop and indie bands."
+            },
+            {
+              "name": "Fort Kochi",
+              "slug": "fort-kochi",
+              "batch": 1,
+              "note": "Biennale art capital hosting underground exhibitions, street fashion shoots, and live sets."
+            },
+            {
+              "name": "Mattancherry",
+              "slug": "mattancherry",
+              "batch": 1,
+              "note": "Historic spice-port neighborhood turned gallery, mural, and independent music hub."
+            },
+            {
+              "name": "Kalamassery",
+              "slug": "kalamassery",
+              "batch": 1,
+              "note": "University and industrial corridor driving student streetwear drops and campus concerts."
+            },
+            {
+              "name": "Maradu",
+              "slug": "maradu",
+              "batch": 1,
+              "note": "Southern Kochi waterfront hub with active fitness, dance, and hip hop communities."
+            },
+            {
+              "name": "Perumbavoor",
+              "slug": "perumbavoor",
+              "batch": 1,
+              "note": "Eastern Ernakulam commercial town with rising demand for limited-edition artist drops."
+            },
+            {
+              "name": "Muvattupuzha",
+              "slug": "muvattupuzha",
+              "batch": 1,
+              "note": "River-confluence town bridging Ernakulam and Idukki's independent music scenes."
+            },
+            {
+              "name": "Angamaly",
+              "slug": "angamaly",
+              "batch": 1,
+              "note": "Northern Ernakulam transit hub connecting airport-corridor creators to Kochi's drop culture."
+            },
+            {
+              "name": "North Paravur",
+              "slug": "north-paravur",
+              "batch": 1,
+              "note": "Coastal heritage town with strong visual arts and grassroots Malayalam rap followers."
+            },
+            {
+              "name": "Kothamangalam",
+              "slug": "kothamangalam",
+              "batch": 1,
+              "note": "Foothill campus town with energetic college festivals and band merch culture."
+            }
+          ]
+        },
+        {
+          "name": "Thrissur",
+          "slug": "thrissur",
+          "batch": 1,
+          "regionNote": "Cultural capital of Kerala where percussive rhythm traditions collide with modern trap, Malayalam rap, and festival energy.",
+          "sceneFocus": "percussion-driven hip hop beats, arts college festivals, and street-culture collectives",
+          "towns": [
+            {
+              "name": "Thrissur",
+              "slug": "thrissur",
+              "batch": 1,
+              "note": "Swaraj Round and cultural-hub city with deep rhythm roots and active rap crews."
+            },
+            {
+              "name": "Chalakudy",
+              "slug": "chalakudy",
+              "batch": 1,
+              "note": "Riverside town between Thrissur and Kochi with growing indie and hip hop listenership."
+            },
+            {
+              "name": "Guruvayur",
+              "slug": "guruvayur",
+              "batch": 1,
+              "note": "Historic town with classical music heritage and younger listeners embracing modern streetwear."
+            },
+            {
+              "name": "Irinjalakuda",
+              "slug": "irinjalakuda",
+              "batch": 1,
+              "note": "Performing-arts town known for Koodiyattam heritage and contemporary campus music."
+            }
+          ]
+        },
+        {
+          "name": "Palakkad",
+          "slug": "palakkad",
+          "batch": 1,
+          "regionNote": "Borderland crossroads blending Carnatic classical roots, Tamil-Malayalam hip hop, and independent engineering-campus bands.",
+          "sceneFocus": "Carnatic-trap fusion, bilingual rap flows, and campus music festivals",
+          "towns": [
+            {
+              "name": "Palakkad",
+              "slug": "palakkad",
+              "batch": 1,
+              "note": "Gap-city music hub connecting Kerala and Tamil Nadu underground hip hop circuits."
+            },
+            {
+              "name": "Ottapalam",
+              "slug": "ottapalam",
+              "batch": 1,
+              "note": "Cinema-heritage town with strong visual storytelling and independent artist support."
+            }
+          ]
+        },
+        {
+          "name": "Malappuram",
+          "slug": "malappuram",
+          "batch": 1,
+          "regionNote": "Football-mad and Mappila-melody rich district producing high-energy street anthems and loyal streetwear communities.",
+          "sceneFocus": "stadium-energy chants, Mappila-inspired vocal cadences, and youth street-fashion crews",
+          "towns": [
+            {
+              "name": "Malappuram",
+              "slug": "malappuram",
+              "batch": 1,
+              "note": "Hilltop district center with passionate youth culture around football, music, and drops."
+            },
+            {
+              "name": "Tirur",
+              "slug": "tirur",
+              "batch": 1,
+              "note": "Coastal-rail hub with active independent music listeners and graphic tee collectors."
+            },
+            {
+              "name": "Perinthalmanna",
+              "slug": "perinthalmanna",
+              "batch": 1,
+              "note": "Student and commercial hub with strong appetite for oversized hoodies and capsule drops."
+            }
+          ]
+        },
+        {
+          "name": "Kozhikode",
+          "slug": "kozhikode",
+          "batch": 1,
+          "regionNote": "Malabar's coastal cultural powerhouse with historic ghazal-to-hip-hop nights, beach cyphers, and loyal indie crowds.",
+          "sceneFocus": "Kozhikode Beach cyphers, Malabar indie bands, and late-night studio sessions",
+          "towns": [
+            {
+              "name": "Kozhikode",
+              "slug": "kozhikode",
+              "batch": 1,
+              "note": "Malabar's capital for live music, beachside street culture, and limited-edition streetwear."
+            },
+            {
+              "name": "Vadakara",
+              "slug": "vadakara",
+              "batch": 1,
+              "note": "Northern Malabar coastal town with strong martial-arts discipline and youth rap fans."
+            }
+          ]
+        },
+        {
+          "name": "Wayanad",
+          "slug": "wayanad",
+          "batch": 1,
+          "regionNote": "Forested highland district inspiring organic acoustic, folk-hop, and slow-crafted independent music collectives.",
+          "sceneFocus": "eco-conscious indie gatherings, highland acoustic sets, and independent visual artists",
+          "towns": [
+            {
+              "name": "Kalpetta",
+              "slug": "kalpetta",
+              "batch": 1,
+              "note": "Wayanad's hill-town center connecting highland creators with Kerala's wider streetwear scene."
+            }
+          ]
+        },
+        {
+          "name": "Kannur",
+          "slug": "kannur",
+          "batch": 1,
+          "regionNote": "North Kerala's textile and rhythm stronghold—handloom heritage meets bold graphic streetwear and fierce underground rap.",
+          "sceneFocus": "textile craftsmanship, high-energy Malayalam rap, and northern Malabar dance crews",
+          "towns": [
+            {
+              "name": "Kannur",
+              "slug": "kannur",
+              "batch": 1,
+              "note": "Historic weaving city where fabric quality and bold underground rap culture intersect."
+            },
+            {
+              "name": "Thalassery",
+              "slug": "thalassery",
+              "batch": 1,
+              "note": "Coastal heritage town with vibrant youth arts, circus-to-street dance roots, and music fans."
+            }
+          ]
+        },
+        {
+          "name": "Kasaragod",
+          "slug": "kasaragod",
+          "batch": 1,
+          "regionNote": "Multilingual northernmost district blending Malayalam, Tulu, Kannada, and Beary influences into a distinct borderland sound.",
+          "sceneFocus": "multilingual rap flows, coastal youth collectives, and cross-border Mangalore-Kochi gigs",
+          "towns": [
+            {
+              "name": "Kasaragod",
+              "slug": "kasaragod",
+              "batch": 1,
+              "note": "Northernmost Kerala hub linking coastal youth culture with Mangalore and Kochi scenes."
+            },
+            {
+              "name": "Kanhangad",
+              "slug": "kanhangad",
+              "batch": 1,
+              "note": "Cultural and educational town with active independent music listeners and streetwear buyers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Karnataka",
+      "slug": "karnataka",
+      "batch": 1,
+      "regionNote": "Home to Bengaluru's thriving English, Kannada, and Malayalam hip hop venues, beatbox battles, and electronic-rap festivals.",
+      "districts": [
+        {
+          "name": "Bengaluru Urban",
+          "slug": "bengaluru-urban",
+          "batch": 1,
+          "regionNote": "India's live-music and tech capital hosting packed hip hop club nights, indie showcases, and streetwear pop-ups.",
+          "sceneFocus": "Indiranagar and Koramangala live venues, producer showcases, and pan-South hip hop collaborations",
+          "towns": [
+            {
+              "name": "Bengaluru",
+              "slug": "bengaluru",
+              "batch": 1,
+              "note": "Major South Indian hip hop, electronic, and indie touring hub with strong Kochi artist crossover."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "slug": "tamil-nadu",
+      "batch": 1,
+      "regionNote": "From Chennai's gaana-meets-boom-bap pioneers to Coimbatore's college stages, Tamil Nadu drives fierce South Indian street culture.",
+      "districts": [
+        {
+          "name": "Chennai",
+          "slug": "chennai",
+          "batch": 1,
+          "regionNote": "Coastal metropolis where gaana rhythms, Tamil rap, and independent electronic producers shape South India's sound.",
+          "sceneFocus": "Chennai cyphers, film-music-to-rap crossovers, and coastal street fashion",
+          "towns": [
+            {
+              "name": "Chennai",
+              "slug": "chennai",
+              "batch": 1,
+              "note": "Major cultural and recording capital connecting Tamil and Malayalam independent artists."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "slug": "maharashtra",
+      "batch": 1,
+      "regionNote": "Epicenter of Indian gully rap, Mumbai studio culture, and Pune's university-driven indie and electronic collectives.",
+      "districts": [
+        {
+          "name": "Mumbai",
+          "slug": "mumbai",
+          "batch": 1,
+          "regionNote": "India's original street-rap powerhouse, home to cyphers, music video directors, and sneaker-streetwear culture.",
+          "sceneFocus": "Mumbai gully rap, Bandra creative studios, and national hip hop showcases",
+          "towns": [
+            {
+              "name": "Mumbai",
+              "slug": "mumbai",
+              "batch": 1,
+              "note": "National hip hop and streetwear capital with pan-India artist collaborations."
+            }
+          ]
+        },
+        {
+          "name": "Pune",
+          "slug": "pune",
+          "batch": 1,
+          "regionNote": "Student and festival city known for underground electronic nights, Marathi-English rap, and campus streetwear.",
+          "sceneFocus": "campus music festivals, Koregaon Park indie gigs, and underground beatmakers",
+          "towns": [
+            {
+              "name": "Pune",
+              "slug": "pune",
+              "batch": 1,
+              "note": "Youth-centric music and design city with strong independent merch culture."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Delhi",
+      "slug": "delhi",
+      "batch": 1,
+      "regionNote": "North India's heavyweight hip hop capital, driving battle rap, bass-heavy club nights, and winter oversized-hoodie streetwear.",
+      "districts": [
+        {
+          "name": "New Delhi",
+          "slug": "new-delhi",
+          "batch": 1,
+          "regionNote": "Capital-region cyphers, Hauz Khas studios, and winter streetwear layering make Delhi a prime hoodie market.",
+          "sceneFocus": "Delhi battle rap, winter heavyweight hoodies, and independent label showcases",
+          "towns": [
+            {
+              "name": "Delhi",
+              "slug": "delhi",
+              "batch": 1,
+              "note": "Major North Indian hip hop and winter-streetwear hub receiving pan-India AIMWEAR drops."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Telangana",
+      "slug": "telangana",
+      "batch": 1,
+      "regionNote": "Hyderabad's bilingual Deccan rap scene, Tollywood-adjacent sound studios, and growing streetwear community.",
+      "districts": [
+        {
+          "name": "Hyderabad",
+          "slug": "hyderabad",
+          "batch": 1,
+          "regionNote": "Deccan hip hop, electronic DJ culture, and Jubilee Hills creative hubs fuel strong demand for limited drops.",
+          "sceneFocus": "Deccan rap collectives, DJ/electronic showcases, and custom artist capsules",
+          "towns": [
+            {
+              "name": "Hyderabad",
+              "slug": "hyderabad",
+              "batch": 1,
+              "note": "Fast-growing South-Central metro for hip hop concerts and artist-designed apparel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "West Bengal",
+      "slug": "west-bengal",
+      "batch": 1,
+      "regionNote": "Kolkata's deep-rooted rock, indie, and Bengali underground rap traditions pair naturally with heritage graphic apparel.",
+      "districts": [
+        {
+          "name": "Kolkata",
+          "slug": "kolkata",
+          "batch": 1,
+          "regionNote": "Park Street live venues, art-school illustrators, and Bengali hip hop collectives anchor eastern India's scene.",
+          "sceneFocus": "Bengali underground rap, indie bands, and art-led graphic tees",
+          "towns": [
+            {
+              "name": "Kolkata",
+              "slug": "kolkata",
+              "batch": 1,
+              "note": "Eastern India's cultural capital for indie bands, rap collectives, and artistic streetwear."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Andhra Pradesh",
+      "slug": "andhra-pradesh",
+      "batch": 1,
+      "regionNote": "Coastal cities like Visakhapatnam and Vijayawada growing fast in independent Telugu rap, DJ sets, and campus fashion.",
+      "districts": []
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "slug": "arunachal-pradesh",
+      "batch": 1,
+      "regionNote": "Northeast rock, folk-metal, and hip hop communities known for expressive stagewear and winter layering.",
+      "districts": []
+    },
+    {
+      "name": "Assam",
+      "slug": "assam",
+      "batch": 1,
+      "regionNote": "Guwahati's thriving Northeast hip hop, b-boying, and indie band ecosystem with strong demand for heavyweight hoodies.",
+      "districts": []
+    },
+    {
+      "name": "Bihar",
+      "slug": "bihar",
+      "batch": 1,
+      "regionNote": "Patna and emerging youth creators building regional Hindi and Bhojpuri hip hop storytelling online.",
+      "districts": []
+    },
+    {
+      "name": "Chhattisgarh",
+      "slug": "chhattisgarh",
+      "batch": 1,
+      "regionNote": "Raipur and Bhilai campus collectives embracing underground rap, street dance, and graphic streetwear.",
+      "districts": []
+    },
+    {
+      "name": "Goa",
+      "slug": "goa",
+      "batch": 1,
+      "regionNote": "India's coastal electronic, psychedelic, and independent live-music hub welcoming touring artists and capsule drops.",
+      "districts": []
+    },
+    {
+      "name": "Gujarat",
+      "slug": "gujarat",
+      "batch": 1,
+      "regionNote": "Ahmedabad and Surat youth collectives blending Gujarati rap, street dance, and clean minimalist streetwear.",
+      "districts": []
+    },
+    {
+      "name": "Haryana",
+      "slug": "haryana",
+      "batch": 1,
+      "regionNote": "Gurugram and regional hip hop powerhouses driving high-energy Desi rap, bass music, and bold apparel.",
+      "districts": []
+    },
+    {
+      "name": "Himachal Pradesh",
+      "slug": "himachal-pradesh",
+      "batch": 1,
+      "regionNote": "Mountain music gatherings in Shimla, Dharamshala, and Kasol pairing acoustic-electronic culture with heavyweight hoodies.",
+      "districts": []
+    },
+    {
+      "name": "Jharkhand",
+      "slug": "jharkhand",
+      "batch": 1,
+      "regionNote": "Ranchi and Jamshedpur street-dance and regional hip hop crews seeking authentic artist-designed clothing.",
+      "districts": []
+    },
+    {
+      "name": "Madhya Pradesh",
+      "slug": "madhya-pradesh",
+      "batch": 1,
+      "regionNote": "Indore and Bhopal indie bands, rap cyphers, and design students supporting homegrown Indian labels.",
+      "districts": []
+    },
+    {
+      "name": "Manipur",
+      "slug": "manipur",
+      "batch": 1,
+      "regionNote": "Imphal's renowned rock, electronic, and hip hop musicians with a sharp eye for stage-ready streetwear.",
+      "districts": []
+    },
+    {
+      "name": "Meghalaya",
+      "slug": "meghalaya",
+      "batch": 1,
+      "regionNote": "Shillong's legendary live-music capital—from blues and rock bands to Khasi hip hop—ideal for heavyweight hoodies.",
+      "districts": []
+    },
+    {
+      "name": "Mizoram",
+      "slug": "mizoram",
+      "batch": 1,
+      "regionNote": "Aizawl's fashion-forward youth culture, vocalists, and hip hop crews embracing oversized silhouettes.",
+      "districts": []
+    },
+    {
+      "name": "Nagaland",
+      "slug": "nagaland",
+      "batch": 1,
+      "regionNote": "Kohima and Dimapur's vibrant band, rap, and festival scene with strong appreciation for custom artist merch.",
+      "districts": []
+    },
+    {
+      "name": "Odisha",
+      "slug": "odisha",
+      "batch": 1,
+      "regionNote": "Bhubaneswar and Cuttack's emerging Odia hip hop, graffiti, and campus-festival streetwear communities.",
+      "districts": []
+    },
+    {
+      "name": "Punjab",
+      "slug": "punjab",
+      "batch": 1,
+      "regionNote": "Global epicenter of Punjabi hip hop, trap production, and bold oversized streetwear silhouettes.",
+      "districts": []
+    },
+    {
+      "name": "Rajasthan",
+      "slug": "rajasthan",
+      "batch": 1,
+      "regionNote": "Jaipur and Udaipur blending Rajasthani folk-electronic fusion, heritage aesthetics, and modern rap.",
+      "districts": []
+    },
+    {
+      "name": "Sikkim",
+      "slug": "sikkim",
+      "batch": 1,
+      "regionNote": "Gangtok's mountain indie bands, hip hop artists, and cold-weather hoodie and fleece culture.",
+      "districts": []
+    },
+    {
+      "name": "Tripura",
+      "slug": "tripura",
+      "batch": 1,
+      "regionNote": "Agartala's growing indie, acoustic, and Northeast hip hop creators connecting with national apparel drops.",
+      "districts": []
+    },
+    {
+      "name": "Uttar Pradesh",
+      "slug": "uttar-pradesh",
+      "batch": 1,
+      "regionNote": "Lucknow, Noida, and Varanasi blending classical heritage with booming Hindi underground rap and streetwear.",
+      "districts": []
+    },
+    {
+      "name": "Uttarakhand",
+      "slug": "uttarakhand",
+      "batch": 1,
+      "regionNote": "Dehradun and Rishikesh campus bands, Pahadi rap voices, and cool-climate oversized hoodie demand.",
+      "districts": []
+    },
+    {
+      "name": "Andaman and Nicobar Islands",
+      "slug": "andaman-and-nicobar-islands",
+      "batch": 1,
+      "regionNote": "Island youth creators and coastal music fans ordering limited-edition Indian streetwear online.",
+      "districts": []
+    },
+    {
+      "name": "Chandigarh",
+      "slug": "chandigarh",
+      "batch": 1,
+      "regionNote": "Planned-city architecture meets Punjabi-Hindi hip hop studios and high-spec streetwear culture.",
+      "districts": []
+    },
+    {
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+      "batch": 1,
+      "regionNote": "Western coastal communities connected to Surat and Mumbai's independent music and fashion waves.",
+      "districts": []
+    },
+    {
+      "name": "Jammu and Kashmir",
+      "slug": "jammu-and-kashmir",
+      "batch": 1,
+      "regionNote": "Srinagar and Jammu's acclaimed Kashmiri hip hop storytellers and winter heavyweight hoodie audiences.",
+      "districts": []
+    },
+    {
+      "name": "Ladakh",
+      "slug": "ladakh",
+      "batch": 1,
+      "regionNote": "High-altitude Himalayan indie bands and youth collectives built for heavyweight 480 GSM fleece.",
+      "districts": []
+    },
+    {
+      "name": "Lakshadweep",
+      "slug": "lakshadweep",
+      "batch": 1,
+      "regionNote": "Island communities closely connected to Kochi's cultural, musical, and apparel ecosystem.",
+      "districts": []
+    },
+    {
+      "name": "Puducherry",
+      "slug": "puducherry",
+      "batch": 1,
+      "regionNote": "Coastal creative enclave of indie musicians, electronic DJs, and minimalist graphic apparel.",
+      "districts": []
+    }
+  ]
+}

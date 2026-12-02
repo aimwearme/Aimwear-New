@@ -38,7 +38,7 @@ export function EditorialChapterCard({ chapter }: EditorialChapterCardProps) {
     <article className="editorial-chapter flex flex-col items-center text-center">
       {/* Roman Numeral */}
       <span
-        className="mb-3 font-serif text-[10px] font-normal tracking-[0.15em] text-[#8A8A8A]"
+        className="mb-3 font-sans text-[10px] font-normal tracking-[0.15em] text-[#8A8A8A]"
         aria-hidden="true"
       >
         {chapter.numeral}

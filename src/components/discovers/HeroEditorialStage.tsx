@@ -328,13 +328,13 @@ export function HeroEditorialStage() {
           ref={statementRef}
           className="mx-auto flex max-w-4xl flex-col items-center text-center"
         >
-          <h2 className="font-display text-[clamp(2rem,5vw,3.75rem)] uppercase leading-[1.02] tracking-[0.04em] text-black">
+          <h1 className="font-display text-[clamp(2rem,5vw,3.75rem)] uppercase leading-[1.02] tracking-[0.04em] text-black">
             {DISCOVERS_CONFIG.section1.statementLines.map((line) => (
               <span key={line} className="block overflow-hidden py-0.5">
                 <span className="statement-line block">{line}</span>
               </span>
             ))}
-          </h2>
+          </h1>
 
           <p className="mt-6 max-w-[340px] font-sans text-[11px] sm:text-[12px] font-light leading-[1.6] text-[#8A8A8A] line-clamp-3">
             {DISCOVERS_CONFIG.section1.statementBody}

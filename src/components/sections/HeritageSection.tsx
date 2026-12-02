@@ -75,7 +75,7 @@ export function HeritageSection() {
           {HOME_CONTENT.heritage.body}
         </p>
         <Link
-          href="/community"
+          href="/our-story"
           className="inline-block border border-black bg-black px-10 py-4 text-[12px] font-semibold tracking-[0.15em] text-white uppercase transition-all duration-300 hover:bg-transparent hover:text-black"
         >
           {HOME_CONTENT.heritage.ctaText}

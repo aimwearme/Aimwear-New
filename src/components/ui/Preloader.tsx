@@ -20,8 +20,11 @@ export function Preloader() {
   const isHome = pathname === "/";
 
   useEffect(() => {
-    // Subpages have no preloader delay; dismiss immediately
-    if (!isHome) {
+    // Subpages or reduced-motion: dismiss immediately
+    const prefersReduced =
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!isHome || prefersReduced) {
       setLoaded(true);
       return;
     }
@@ -68,8 +71,7 @@ export function Preloader() {
 
   return (
     <div
-      role="status"
-      aria-label="Loading AIMWEAR"
+      aria-hidden="true"
       className={`fixed inset-0 z-[var(--z-preloader)] flex flex-col items-center justify-center bg-white text-black transition-opacity duration-500 ease-[var(--ease-cinematic)] ${
         isFadingOut ? "opacity-0 pointer-events-none" : "opacity-100"
       }`}
@@ -105,7 +107,7 @@ export function Preloader() {
           <span className="font-display tracking-[0.24em] text-xs uppercase text-black font-medium">
             AIMWEAR
           </span>
-          <span className="font-mono text-[11px] tracking-widest text-neutral-500 font-light tabular-nums">
+          <span className="font-sans text-[11px] tracking-widest text-neutral-500 font-light tabular-nums">
             {progress}%
           </span>
         </div>

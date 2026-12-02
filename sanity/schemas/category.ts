@@ -1,0 +1,20 @@
+export const categorySchema = {
+  name: "category",
+  title: "Shop Category",
+  type: "document",
+  fields: [
+    { name: "name", title: "Name", type: "string" },
+    { name: "slug", title: "Slug", type: "slug", options: { source: "name" } },
+    { name: "singular", title: "Singular Label", type: "string" },
+    { name: "shortDesc", title: "Short Description", type: "text" },
+    { name: "fabricSpec", title: "Fabric Specification", type: "text" },
+    { name: "fitSpec", title: "Fit Specification", type: "text" },
+    { name: "designNotes", title: "Design Notes", type: "text" },
+    { name: "stageUseCase", title: "Stage Use Case", type: "text" },
+    { name: "isLiveInDiscovers", title: "Live in Discovers?", type: "boolean", initialValue: false },
+    { name: "featuredPieceName", title: "Featured Piece Name", type: "string" },
+    { name: "priceInr", title: "Real Price (INR, leave blank if pre-order TBD)", type: "number" },
+    { name: "imageUrl", title: "Image Path or URL", type: "string" },
+    { name: "imageAlt", title: "Image Alt Text", type: "string" },
+  ],
+};

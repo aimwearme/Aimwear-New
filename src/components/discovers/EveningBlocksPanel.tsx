@@ -98,7 +98,7 @@ export function EveningBlocksPanel({ trackRef }: EveningBlocksPanelProps) {
               <div className="overflow-hidden mb-3">
                 <span
                   style={lineStyle(0)}
-                  className="block font-serif text-[10px] tracking-[0.15em] text-[#8A8A8A]"
+                  className="block font-sans text-[10px] tracking-[0.15em] text-[#8A8A8A]"
                 >
                   {block.numeral}
                 </span>

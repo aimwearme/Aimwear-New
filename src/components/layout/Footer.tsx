@@ -4,9 +4,10 @@ import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { HOME_CONTENT } from "@/content/home";
-import { AvatarGroup } from "@/components/ui/avatar-group";
-import { InstagramIcon, YoutubeIcon, FacebookIcon, XIcon } from "@/components/ui/social-icons";
 import { AimwearLogo } from "@/components/ui/aimwear-logo";
+import { SocialPlatformsRow } from "@/components/ui/social-platforms-row";
+import { CATEGORIES, GUIDES } from "@/data/seo/catalog";
+import { getAllStates } from "@/lib/seo/location-tree";
 
 /**
  * Global footer matching the updated Aimwear specifications.
@@ -40,27 +41,12 @@ export function Footer() {
             </Link>
           ))}
 
-          {/* Social Platforms Row with AvatarGroup */}
+          {/* Social Platforms Row with Even Spacing, Hover Colors & Mobile Handles */}
           <div className="flex flex-col space-y-3 pt-6">
-            <span className="text-[10px] uppercase font-mono tracking-widest text-[var(--color-muted)]">
+            <span className="text-[10px] uppercase font-sans tracking-widest text-[var(--color-muted)]">
               Ecosystem Handles
             </span>
-            <div className="flex flex-wrap items-center gap-5">
-              {HOME_CONTENT.footer.socialPlatforms.map((platform) => (
-                <div key={platform.name} className="flex items-center gap-2">
-                  <span
-                    title={platform.name}
-                    className="flex h-7 w-7 items-center justify-center rounded-full bg-neutral-100 text-black border border-neutral-200"
-                  >
-                    {platform.type === "instagram" && <InstagramIcon className="w-3.5 h-3.5" />}
-                    {platform.type === "youtube" && <YoutubeIcon className="w-3.5 h-3.5" />}
-                    {platform.type === "facebook" && <FacebookIcon className="w-3.5 h-3.5" />}
-                    {platform.type === "x" && <XIcon className="w-3 h-3" />}
-                  </span>
-                  <AvatarGroup avatars={platform.accounts} size={28} overlap={8} />
-                </div>
-              ))}
-            </div>
+            <SocialPlatformsRow />
           </div>
         </div>
 
@@ -73,6 +59,58 @@ export function Footer() {
           ))}
           <div className="pt-4 text-xs">
             <span>{contact.subscribePrompt}</span>
+          </div>
+        </div>
+      </div>
+
+      {/* Explore SEO Hub (Top Categories, Guides & Indian States) */}
+      <div className="border-t border-black/10 pt-8 pb-8">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-6 text-[11px]">
+          <div className="md:col-span-3">
+            <span className="block font-semibold uppercase tracking-[0.14em] text-black mb-2">
+              Explore Streetwear
+            </span>
+            <ul className="flex flex-wrap gap-x-4 gap-y-1.5 text-[var(--color-muted)]">
+              {CATEGORIES.map((c) => (
+                <li key={c.slug}>
+                  <Link href={`/shop/${c.slug}`} className="hover:text-black transition-colors">
+                    {c.name}
+                  </Link>
+                </li>
+              ))}
+              <li>
+                <Link href="/artist-merch/mury" className="hover:text-black transition-colors">
+                  MURY Merch
+                </Link>
+              </li>
+              <li>
+                <Link href="/custom-artist-merch/kochi" className="hover:text-black transition-colors">
+                  Custom Artist Merch
+                </Link>
+              </li>
+              <li>
+                <Link href={GUIDES[0] ? `/guides/${GUIDES[0].slug}` : "/guides/hip-hop-fashion-in-kerala"} className="hover:text-black transition-colors">
+                  Kerala Hip Hop Guide
+                </Link>
+              </li>
+            </ul>
+          </div>
+          <div className="md:col-span-9">
+            <span className="block font-semibold uppercase tracking-[0.14em] text-black mb-2">
+              Hip Hop Merch Across India
+            </span>
+            <ul className="flex flex-wrap gap-x-3 gap-y-1 text-[var(--color-muted)]">
+              {getAllStates(1).map((state) => (
+                <li key={state.slug}>
+                  <Link
+                    href={`/hip-hop-merch-in/${state.slug}`}
+                    className="hover:text-black transition-colors"
+                  >
+                    {state.name}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
       </div>

@@ -13,6 +13,7 @@ export function VideoEmbedSection() {
   const sectionRef = useRef<HTMLElement>(null);
   const iframeRef = useRef<HTMLIFrameElement>(null);
   const [inView, setInView] = useState(false);
+  const [shouldLoadEmbed, setShouldLoadEmbed] = useState(false);
   const [isMuted, setIsMuted] = useState(true);
 
   const postCommand = useCallback((func: string, args: unknown[] = []) => {
@@ -32,12 +33,13 @@ export function VideoEmbedSection() {
         const visible = Boolean(entry?.isIntersecting);
         setInView(visible);
         if (visible) {
+          setShouldLoadEmbed(true);
           postCommand("playVideo");
         } else {
           postCommand("pauseVideo");
         }
       },
-      { threshold: 0.15 }
+      { rootMargin: "200px 0px", threshold: 0.1 }
     );
     observer.observe(el);
     return () => observer.disconnect();
@@ -61,16 +63,21 @@ export function VideoEmbedSection() {
       className="relative w-full bg-black text-white py-20 px-[var(--page-padding)]"
     >
       <div className="relative mx-auto w-full max-w-6xl aspect-[16/9] bg-black border border-neutral-800 overflow-hidden">
-        {/* Background YouTube Embed */}
-        <iframe
-          ref={iframeRef}
-          src={YOUTUBE_EMBED_SRC}
-          title="YouTube video player"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          referrerPolicy="strict-origin-when-cross-origin"
-          allowFullScreen
-          className="pointer-events-none absolute inset-0 h-full w-full border-0"
-        />
+        {/* Background YouTube Embed (lazy-mounted on scroll for Core Web Vitals) */}
+        {shouldLoadEmbed ? (
+          <iframe
+            ref={iframeRef}
+            src={YOUTUBE_EMBED_SRC}
+            title="AIMWEAR live underground music showcase video"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            className="pointer-events-none absolute inset-0 h-full w-full border-0"
+          />
+        ) : (
+          <div className="absolute inset-0 bg-neutral-950" aria-hidden="true" />
+        )}
 
         {/* Subtle Dark Scrim */}
         <div

@@ -38,10 +38,10 @@ export function AssetPlaceholder({
             : "bg-neutral-200/80 border-black/10 text-neutral-500"
         } ${className}`}
       >
-        <span className="font-mono text-[9px] tracking-[0.14em] uppercase break-all">
+        <span className="font-sans text-[9px] tracking-[0.14em] uppercase break-all">
           {label}
         </span>
-        <span className="mt-1 font-mono text-[8px] tracking-widest opacity-70">
+        <span className="mt-1 font-sans text-[8px] tracking-widest opacity-70">
           {aspectRatio}
         </span>
       </div>

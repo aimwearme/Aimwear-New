@@ -56,10 +56,10 @@ export function DetailImageReveal({
                 aria-label={alt}
                 className="flex h-full w-full flex-col items-center justify-center px-2 text-center select-none"
               >
-                <span className="font-mono text-[9px] uppercase tracking-[0.14em] text-neutral-600 break-all">
+                <span className="font-sans text-[9px] uppercase tracking-[0.14em] text-neutral-600 break-all">
                   {label}
                 </span>
-                <span className="mt-1 font-mono text-[8px] tracking-widest text-neutral-500">
+                <span className="mt-1 font-sans text-[8px] tracking-widest text-neutral-500">
                   3:4
                 </span>
               </div>
@@ -85,7 +85,7 @@ export function DetailImageReveal({
               ? "none"
               : "opacity 600ms cubic-bezier(0.16, 1, 0.3, 1) 200ms",
           }}
-          className="mt-2 font-mono text-[9px] uppercase tracking-[0.18em] text-[#8A8A8A]"
+          className="mt-2 font-sans text-[9px] uppercase tracking-[0.18em] text-[#8A8A8A]"
         >
           {caption}
         </span>

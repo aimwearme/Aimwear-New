@@ -10,10 +10,10 @@ export interface NavRoute {
 
 export const SITE_CONFIG = {
   name: "AIMWEAR",
-  tagline: "Hip Hop Fashion and Culture Ecosystem",
+  tagline: "Hip Hop Merch, Streetwear & Artist Apparel | Kochi, Kerala",
   description:
-    "A premium, cinematic, scroll-driven digital ecosystem for hip hop fashion, art, and culture.",
-  url: "https://aimwear.vercel.app",
+    "AIMWEAR is a Kochi, Kerala hip hop and all-genre artist merch & streetwear brand. Pre-order 480 GSM hoodies, sleeveless hoodies and graphic tees.",
+  url: "https://aimwear.me",
   author: "AIMWEAR",
 } as const;
 

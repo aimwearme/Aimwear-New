@@ -59,7 +59,7 @@ export function BoutiqueSection() {
             <span className="text-xs font-medium tracking-tight mb-1">
               {HOME_CONTENT.boutique.product.name}
             </span>
-            <span className="text-[11px] font-mono text-[var(--color-muted)]">
+            <span className="text-[11px] font-sans text-[var(--color-muted)]">
               {HOME_CONTENT.boutique.product.price}
             </span>
           </div>

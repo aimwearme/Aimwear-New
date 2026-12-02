@@ -95,14 +95,14 @@ export function DialHud({
       {/* Bottom-left crossfading chapter label (400ms) */}
       <div className="fixed bottom-7 left-7">
         <span
-          className={`absolute left-0 bottom-0 whitespace-nowrap font-mono text-[8px] uppercase tracking-[0.2em] text-white/80 transition-opacity duration-400 ${
+          className={`absolute left-0 bottom-0 whitespace-nowrap font-sans text-[8px] uppercase tracking-[0.2em] text-white/80 transition-opacity duration-400 ${
             activeChapter === "afternoon" ? "opacity-100" : "opacity-0"
           }`}
         >
           {afternoonLabel}
         </span>
         <span
-          className={`absolute left-0 bottom-0 whitespace-nowrap font-mono text-[8px] uppercase tracking-[0.2em] text-white/80 transition-opacity duration-400 ${
+          className={`absolute left-0 bottom-0 whitespace-nowrap font-sans text-[8px] uppercase tracking-[0.2em] text-white/80 transition-opacity duration-400 ${
             activeChapter === "evening" ? "opacity-100" : "opacity-0"
           }`}
         >

@@ -6,9 +6,8 @@ import { useAppStore } from "@/store/useAppStore";
 import { useLenis } from "@/hooks/useLenis";
 import { useMenuReveal } from "@/hooks/use-menu-reveal";
 import { HOME_CONTENT } from "@/content/home";
-import { AvatarGroup } from "@/components/ui/avatar-group";
-import { InstagramIcon, YoutubeIcon, FacebookIcon, XIcon } from "@/components/ui/social-icons";
 import { AimwearLogo } from "@/components/ui/aimwear-logo";
+import { SocialPlatformsRow } from "@/components/ui/social-platforms-row";
 
 /**
  * Fullscreen sliding menu overlay with editorial typography,
@@ -152,26 +151,11 @@ export function MenuOverlay() {
         </div>
 
         {/* Social Platforms Row */}
-        <div className="mt-4 pt-3 border-t border-black/5 flex flex-wrap items-center gap-4">
-          <span className="text-[10px] font-mono tracking-widest uppercase text-black">
+        <div className="mt-4 pt-3 border-t border-black/5 flex flex-col gap-3">
+          <span className="text-[10px] font-sans tracking-widest uppercase text-black">
             Follow Us:
           </span>
-          <div className="flex flex-wrap items-center gap-4">
-            {HOME_CONTENT.footer.socialPlatforms.map((platform) => (
-              <div key={platform.name} className="flex items-center gap-1.5">
-                <span
-                  title={platform.name}
-                  className="flex h-6 w-6 items-center justify-center rounded-full bg-neutral-100 text-black border border-neutral-200"
-                >
-                  {platform.type === "instagram" && <InstagramIcon className="w-3 h-3" />}
-                  {platform.type === "youtube" && <YoutubeIcon className="w-3 h-3" />}
-                  {platform.type === "facebook" && <FacebookIcon className="w-3 h-3" />}
-                  {platform.type === "x" && <XIcon className="w-2.5 h-2.5" />}
-                </span>
-                <AvatarGroup avatars={platform.accounts} size={24} overlap={6} />
-              </div>
-            ))}
-          </div>
+          <SocialPlatformsRow compact />
         </div>
       </div>
     </div>

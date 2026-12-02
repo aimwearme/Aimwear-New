@@ -42,7 +42,7 @@ export function NewsSection() {
             </div>
 
             {/* Date & Category Tag */}
-            <div className="flex items-center gap-2 text-[10px] font-mono text-[var(--color-muted)] pt-1">
+            <div className="flex items-center gap-2 text-[10px] font-sans text-[var(--color-muted)] pt-1">
               <span>{card.date}</span>
               <span>·</span>
               <span className="uppercase tracking-widest">{card.category}</span>

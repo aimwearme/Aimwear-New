@@ -85,7 +85,7 @@ export function NewsletterSection() {
             </button>
           </form>
         ) : (
-          <div className="pt-4 text-xs font-mono tracking-widest text-emerald-400">
+          <div className="pt-4 text-xs font-sans tracking-widest text-emerald-400">
             [DISPATCH SUBSCRIPTION CONFIRMED]
           </div>
         )}
